@@ -22,11 +22,35 @@
           }
         },
         {
+          "client_id": "393611506422-7n2l40cm78859hacs9ojtktl4hhfr94g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sincro.sincro_mobile",
+            "certificate_hash": "29c5d90d4f33a5ff3c15161ad532d713730bd24d"
+          }
+        },
+        {
           "client_id": "393611506422-d132uohiegdamscbk9evnc9afrb5tbpo.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.sincro.sincro_mobile",
             "certificate_hash": "b6ad81ff858d72a7d7a2cfc860e7a5367c0d4a1b"
+          }
+        },
+        {
+          "client_id": "393611506422-deeq96pc0lkod7o0j1ssc2ugsvmhb0nc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sincro.sincro_mobile",
+            "certificate_hash": "186d7e8e8ece24ae726e894fef76fd04b5886bcb"
+          }
+        },
+        {
+          "client_id": "393611506422-f0s46ileeqifeciap1nr3adn69e2kdp3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sincro.sincro_mobile",
+            "certificate_hash": "6b17a674b932a261caf901143d66db2d14e173d7"
           }
         },
         {

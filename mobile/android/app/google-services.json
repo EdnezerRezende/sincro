@@ -14,11 +14,19 @@
       },
       "oauth_client": [
         {
-          "client_id": "393611506422-d132uohiegdamscbk9evnc9afrb5tbpo.apps.googleusercontent.com",
+          "client_id": "393611506422-04dmpciova4gtmf7nmi6sigbcmf26ppn.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.sincro.sincro_mobile",
             "certificate_hash": "5838dbadc81f91e30d11ded622a0c76e9112fd33"
+          }
+        },
+        {
+          "client_id": "393611506422-d132uohiegdamscbk9evnc9afrb5tbpo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sincro.sincro_mobile",
+            "certificate_hash": "b6ad81ff858d72a7d7a2cfc860e7a5367c0d4a1b"
           }
         },
         {

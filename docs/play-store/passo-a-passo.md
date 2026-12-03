@@ -140,3 +140,26 @@ Instale pelo link do Teste interno e confira:
 
 Teste fechado com **12 testadores por 14 dias seguidos** (`gh workflow run android-release.yml -f play_track=alpha`)
 → **Painel** → **Solicitar acesso à produção**. Comece o quanto antes, porque é o prazo mais longo.
+
+## 10. Enviar uma versão nova ao Teste interno (rotina)
+
+**Automático (em uso desde 02/12/2026).** A conta de serviço `github-play-publisher` (permissão só de
+faixas de teste, só no Sincro) e o segredo `PLAY_SERVICE_ACCOUNT_JSON` do environment
+`android-release` fazem o GitHub enviar o AAB sozinho.
+
+1. Commit e push na master com mudança em `mobile/`. O CI roda e, se passar, o **Android release**
+   constrói o AAB (código de versão = 1000 + número da execução) e o envia à faixa **interna**.
+2. Para escolher a faixa ou reenviar sem mudar código:
+   `gh workflow run android-release.yml -f play_track=internal -f firebase=false -f release_notes="..."`
+   (faixas: `internal`, `alpha` = teste fechado, `beta`, `production`; produção entra como rascunho).
+3. Testar no celular, atualizando pelo link do teste interno.
+
+Primeiro envio automático: execução 47006224117, versão 1010, faixa interna.
+
+**Se o envio falhar:** `The caller does not have permission` = a conta de serviço perdeu a permissão
+na Play Console; `versionCode has already been used` = alguém enviou um AAB à mão com código maior.
+
+**Alternativa manual** (se o automático estiver fora): baixar o artefato com
+`gh run download <id>`, conferir o SHA-1 `B6:AD:81:FF:85:8D:72:A7:D7:A2:CF:C8:60:E7:A5:36:7C:0D:4A:1B`
+com `keytool -printcert -jarfile app-release.aab` e arrastar o `.aab` em Teste interno → Criar nova
+versão (o arquivo tem ~67 MB, acima do limite de 10 MB da ferramenta de navegador).
